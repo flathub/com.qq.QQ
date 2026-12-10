@@ -53,8 +53,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OpenPrinting/cups.git
-        tag: v2.4.20
-        commit: ef80eeaea51430a055948240eea3f28ef5354edf
+        tag: v2.4.21
+        commit: e888cb5424610033d0a5b1f761d35fea82a8ea90
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -119,9 +119,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [x86_64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_amd64.deb
-        sha256: 92336673431dee3a06f5bb5143bac0127617515c10383e712791106ad3314a9f
-        size: 189042132
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb
+        sha256: 1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd
+        size: 189593446
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
@@ -131,9 +131,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [aarch64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_arm64.deb
-        sha256: 9cb27974987d012d4997f7f86c5dabae0e8393f309c3171913a4eb815f771b25
-        size: 210107460
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_arm64.deb
+        sha256: 283e15ce945359570f45bc9bccb4b1b031e99b7e21876b19cf5afbd2ffb8751a
+        size: 210447024
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
