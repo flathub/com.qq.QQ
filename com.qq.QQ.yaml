@@ -70,7 +70,7 @@ modules:
           type: git
           tag-pattern: ^krb5-([\d.]+)-final$
       - type: patch
-        patch: patches/0001-configure.ac-replace-K5_AC_INIT-with-explicit-AC_INI.patch
+        path: patches/0001-configure.ac-replace-K5_AC_INIT-with-explicit-AC_INI.patch
       - type: shell
         dest: src
         commands:
