@@ -69,6 +69,10 @@ modules:
         x-checker-data:
           type: git
           tag-pattern: ^krb5-([\d.]+)-final$
+      - type: shell
+        dest: src
+        commands:
+          - autoreconf -si
 
   - name: fontconfig
     buildsystem: simple
