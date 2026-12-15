@@ -25,6 +25,9 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="3.2.36-55648" date="2026-12-14">
+      <description></description>
+    </release>
     <release version="3.2.36-55539" date="2026-12-09"/>
     <release version="3.2.36-55123" date="2026-11-26"/>
     <release version="3.2.35-54395" date="2026-10-28"/>
