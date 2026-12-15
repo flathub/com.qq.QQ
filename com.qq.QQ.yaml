@@ -62,14 +62,19 @@ modules:
   - name: kerberos
     subdir: src
     sources:
-      - type: archive
-        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz
-        sha256: fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b
+      - type: git
+        url: https://github.com/krb5/krb5.git
+        tag: krb5-1.22.4-final
+        commit: c0453c4a4c0e543d95e903646ca02e31144ae0bb
         x-checker-data:
-          type: anitya
-          project-id: 13287
-          url-template: https://kerberos.org/dist/krb5/$major.$minor/krb5-$major.$minor.$patch.tar.gz
-          stable-only: true
+          type: git
+          tag-pattern: ^krb5-([\d.]+)-final$
+      - type: patch
+        path: patches/0001-configure.ac-replace-K5_AC_INIT-with-explicit-AC_INI.patch
+      - type: shell
+        dest: src
+        commands:
+          - autoreconf -si
 
   - name: fontconfig
     buildsystem: simple
@@ -119,9 +124,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [x86_64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb
-        sha256: 1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd
-        size: 189593446
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c937869e/linuxqq_3.2.36-55648_amd64.deb
+        sha256: 145632699ccccc2c8fef178400a722d3b1cb45711ede6efb250c164a76d990e5
+        size: 189595990
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
@@ -131,9 +136,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [aarch64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_arm64.deb
-        sha256: 283e15ce945359570f45bc9bccb4b1b031e99b7e21876b19cf5afbd2ffb8751a
-        size: 210447024
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c937869e/linuxqq_3.2.36-55648_arm64.deb
+        sha256: fe726fd4f641356090295d96879fabf2b6d6a776544afe7ff2c76dd0be962710
+        size: 210315572
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
