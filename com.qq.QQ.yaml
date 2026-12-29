@@ -64,8 +64,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/krb5/krb5.git
-        tag: krb5-1.22.4-final
-        commit: c0453c4a4c0e543d95e903646ca02e31144ae0bb
+        tag: krb5-1.22.5-final
+        commit: ea4b8614b484807b1923f989c819c2b5d12fb8d0
         x-checker-data:
           type: git
           tag-pattern: ^krb5-([\d.]+)-final$
@@ -124,9 +124,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [x86_64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_amd64.deb
-        sha256: 68da7d61a0798f79e65788fb8c07497e1800954c3b7110e510a576d21312f48c
-        size: 189613316
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.39/beta/0e69ce66/linuxqq_3.2.38-56224_amd64.deb
+        sha256: 97a0aca48eeedd461453534e1be94af4ac49f848c0e53a336e3d0fab6b46cc48
+        size: 192945586
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
@@ -136,9 +136,9 @@ modules:
       - type: extra-data
         filename: qq.deb
         only-arches: [aarch64]
-        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_arm64.deb
-        sha256: d523b00a52fb8cc81cf40700943fa51dd57b925c2210fda80de5ebdfa364d167
-        size: 210318640
+        url: https://qqdl.gtimg.cn/qqfile/QQNT/9.9.39/beta/0e69ce66/linuxqq_3.2.38-56224_arm64.deb
+        sha256: ac7ced31381a560298bd3c8895c18c4bce0c26748892137816fdd69ee11010f2
+        size: 213965904
         x-checker-data:
           type: html
           url: https://docs.qq.com/doc/DVXNoRlpKaWhEY015
